@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Company Landing Page</title>
+
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+
+    <!-- AOS Animations -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+      rel="stylesheet"
+    />
+
+    <style>
+        body {
+            background-color: #f5f2ed; /* nude tone */
+            color: #2c2c2c;
+            font-family: "Inter", sans-serif;
+        }
+
+        /* Navbar */
+        .navbar-custom {
+            background: rgba(248, 245, 240, 0.8);
+            backdrop-filter: blur(8px);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 90vh;
+            background: url("https://source.unsplash.com/1600x900/?construction") center/cover no-repeat;
+            position: relative;
+            display: flex;
+            align-items: center;
+            color: #fff;
+        }
+        .hero-overlay {
+            background: rgba(0,0,0,0.45);
+            position: absolute;
+            top:0;
+            left:0;
+            height:100%;
+            width:100%;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 550px;
+        }
+
+        .btn-main {
+            background: #c9a66b;
+            border: none;
+            color: white;
+        }
+
+        .service-card {
+            transition: 0.3s;
+            cursor: pointer;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+
+        /* Project Images */
+        .project-img {
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .testimonial-card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: rgba(0,0,0,0.1) 0 4px 20px;
+        }
+
+        /* Footer */
+        .footer {
+            background: #2c2c2c;
+            color: #eee;
+            padding: 40px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-custom fixed-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">MUMIAS POWER</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-center">
+        <li class="nav-item mx-2"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item mx-2"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item mx-2"><a class="nav-link" href="projects.html">Projects</a></li>
+        <li class="nav-item mx-2"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item mx-2"><a class="nav-link" href="#">Contact</a></li>
+        <li class="nav-item ms-3">
+          <a class="btn btn-main px-4" href="#">Request Quote</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container text-white">
+        <div class="hero-content" data-aos="fade-right">
+            <h1 class="display-4 fw-bold">Building Quality. Powering Reliability.</h1>
+            <p class="lead mt-3">
+                Engineering excellence in construction, electrical systems, ICT networks,
+                transformer setup, and professional supplies.
+            </p>
+
+            <div class="mt-4">
+                <a class="btn btn-main btn-lg me-3" href="#">Request a Quote</a>
+                <a class="btn btn-outline-light btn-lg" href="projects.html">View Projects</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section class="py-5">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-4">What We Do</h2>
+
+    <div class="row g-4">
+      <!-- Card 1 -->
+      <div class="col-md-4" data-aos="fade-up">
+        <div class="p-4 bg-white rounded service-card">
+            <i class="bi bi-building fs-1 mb-3"></i>
+            <h5 class="fw-bold">Building & Construction</h5>
+            <p>Commercial, residential, and civil engineering project execution.</p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="p-4 bg-white rounded service-card">
+            <i class="bi bi-lightning-charge fs-1 mb-3"></i>
+            <h5 class="fw-bold">Electrical & Transformer Installation</h5>
+            <p>Safe, certified electrical work and power system setup.</p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="p-4 bg-white rounded service-card">
+            <i class="bi bi-wifi fs-1 mb-3"></i>
+            <h5 class="fw-bold">ICT & Network Setup</h5>
+            <p>Structured cabling, CCTV, WiFi, and enterprise networking.</p>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-md-4" data-aos="fade-up">
+        <div class="p-4 bg-white rounded service-card">
+            <i class="bi bi-people fs-1 mb-3"></i>
+            <h5 class="fw-bold">Technical Consultancy</h5>
+            <p>Professional guidance on power, construction and IT systems.</p>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="p-4 bg-white rounded service-card">
+            <i class="bi bi-tv fs-1 mb-3"></i>
+            <h5 class="fw-bold">Electronics Supply</h5>
+            <p>Quality electronics and installations for homes and businesses.</p>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="p-4 bg-white rounded service-card">
+            <i class="bi bi-box-seam fs-1 mb-3"></i>
+            <h5 class="fw-bold">Stationery & Office Supplies</h5>
+            <p>Reliable sourcing and supply of office and industrial materials.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="container py-5">
+  <h2 class="fw-bold text-center mb-4">Recent Projects</h2>
+
+  <div id="projectsCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+
+      <div class="carousel-item active">
+        <img src="assets/images/B&C.jpg" class="d-block w-100 project-img" />
+      </div>
+
+      <div class="carousel-item">
+        <img src="assets/images/construction1.jpg" class="d-block w-100 project-img" />
+      </div>
+
+      <div class="carousel-item">
+        <img src="assets/images/swimming.jpg" class="d-block w-100 project-img" />
+      </div>
+
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#projectsCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#projectsCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+</section>
+
+<!-- ABOUT SNAPSHOT -->
+<section class="py-5">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <div class="col-md-6" data-aos="fade-right">
+        
+        <img src="assets/images/pic3.jpg" class="img-fluid rounded shadow-sm">
+      </div>
+
+      <div class="col-md-6" data-aos="fade-left">
+        <h2 class="fw-bold">Delivering Engineering Excellence</h2>
+        <p class="mt-3">
+          We provide multi-disciplinary solutions across construction, power systems,
+          ICT networks, consultancy, and technical supply chains.
+          Our teams are certified, safety-driven, and quality-focused.
+        </p>
+
+        <a class="btn btn-main px-4 mt-3" href="#">Learn More</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="py-5 bg-white">
+  <div class="container">
+    <h2 class="fw-bold text-center mb-4">What Clients Say</h2>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="testimonial-card">
+          <p>“Professional team with excellent electrical installation work.”</p>
+          <small class="text-muted">— Client A</small>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="testimonial-card">
+          <p>“Their ICT setup improved our office operations significantly.”</p>
+          <small class="text-muted">— Client B</small>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="testimonial-card">
+          <p>“Reliable supplier and always on time with deliveries.”</p>
+          <small class="text-muted">— Client C</small>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="py-5 text-center" style="background:#e8e2d6;">
+  <div class="container">
+    <h2 class="fw-bold">Ready to Start Your Project?</h2>
+    <p class="mt-2">Quality, safety, and reliability in every service we deliver.</p>
+    <a class="btn btn-main btn-lg px-4 mt-3" href="#">Request a Quote</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-md-4">
+        <h5>YourCompany</h5>
+        <p>Engineering | Construction | ICT | Electrical</p>
+      </div>
+
+      <div class="col-md-2">
+        <h6 class="fw-bold">Quick Links</h6>
+        <ul class="list-unstyled">
+          <li>Home</li>
+          <li>Services</li>
+          <li>Projects</li>
+          <li>About</li>
+        </ul>
+      </div>
+
+      <div class="col-md-3">
+        <h6 class="fw-bold">Contact</h6>
+        <p>Email: info@company.com</p>
+        <p>Phone: +254 700 000 000</p>
+        <p>Nairobi, Kenya</p>
+      </div>
+
+      <div class="col-md-3">
+        <h6 class="fw-bold">Follow Us</h6>
+        <i class="bi bi-facebook me-2"></i>
+        <i class="bi bi-instagram me-2"></i>
+        <i class="bi bi-linkedin"></i>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+<script>
+    AOS.init();
+</script>
+
+</body>
+</html>
